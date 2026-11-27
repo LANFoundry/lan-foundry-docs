@@ -2,7 +2,7 @@
 
 This guide walks through creating a dedicated VLAN for your security cameras in OPNsense, configuring DHCP so cameras get IP addresses automatically, and setting up firewall rules so cameras can only communicate with your NVR. Nothing else on your network will be able to reach your cameras directly, and your cameras won't be able to reach the internet or any other network segment.
 
-If you haven't read the [network segmentation and VLANs](../privacy/blocking-telemetry.md) guide yet, start there. It explains what a VLAN is and why you want one before walking through the configuration steps here.
+If you haven't read the [network segmentation and VLANs](../privacy/network-segmentation.md) guide yet, start there. It explains what a VLAN is and why you want one before walking through the configuration steps here.
 
 ---
 

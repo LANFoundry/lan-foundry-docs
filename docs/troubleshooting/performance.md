@@ -161,7 +161,7 @@ The web interface doesn't show inference speed. To check it, query Frigate's sta
 sudo docker exec frigate curl -s http://127.0.0.1:5000/api/stats | jq '.detectors'
 ```
 
-A Hailo-8 should report an `inference_speed` around 7ms. CPU detection runs at 80–150ms. See [AI accelerator setup](../cameras/hailo-tpu.md#part-4-verify-frigate-is-using-the-accelerator) for a version that doesn't need `jq`.
+A Hailo-8 should report an `inference_speed` around 7ms. CPU detection runs at 80–150ms. See [AI accelerator setup](../cameras/ai-accelerator.md#part-4-verify-frigate-is-using-the-accelerator) for a version that doesn't need `jq`.
 
 Check Frigate logs for detector startup messages:
 
@@ -279,7 +279,7 @@ If the main stream alone causes high CPU when probed, lower the camera's bitrate
 
 Once performance is back to normal:
 
-- [Setting up an AI accelerator](../cameras/hailo-tpu.md), if you're adding an accelerator to a Vigil system
+- [Setting up an AI accelerator](../cameras/ai-accelerator.md), if you're adding an accelerator to a Vigil system
 - [Tuning motion sensitivity to reduce false alerts](../cameras/tuning-sensitivity.md), once detection is keeping up
 - [Checking drive health](../storage/drive-health.md), if storage I/O was the bottleneck
 

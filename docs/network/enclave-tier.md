@@ -112,7 +112,7 @@ The VLAN, DHCP, firewall, and local DNS configuration is the same as covered in 
 
 ## What doesn't apply here
 
-[Remote access with WireGuard](vpn-wireguard.md) and [Remote access with Tailscale](../privacy/remote-access.md) are both **not applicable** to Enclave, since both need outbound network connectivity, which this tier doesn't have. If remote access matters to you, Sentinel is the tier to look at instead.
+[Remote access with WireGuard](vpn-wireguard.md) and [Remote access with Tailscale](../privacy/remote-access-tailscale.md) are both **not applicable** to Enclave, since both need outbound network connectivity, which this tier doesn't have. If remote access matters to you, Sentinel is the tier to look at instead.
 
 The same goes for two troubleshooting guides, [Can't reach service by hostname](../troubleshooting/hostname.md) and [Not receiving notifications](../troubleshooting/notifications.md). The rest of [Troubleshooting](../troubleshooting/index.md) applies; run its commands from the local terminal instead of over SSH.
 
@@ -120,6 +120,6 @@ The same goes for two troubleshooting guides, [Can't reach service by hostname](
 
 ## Where to go from here
 
-- [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md), for the VLAN-level segmentation model Enclave goes a step further than
+- [Understanding network segmentation and VLANs](../privacy/network-segmentation.md), for the VLAN-level segmentation model Enclave goes a step further than
 - [Network Setup](index.md), for the OPNsense configuration itself, unchanged from any other tier
 - [Running your own containers safely](../further/container-networking.md), if you're extending the stack and want to keep the same isolation principle for anything you add

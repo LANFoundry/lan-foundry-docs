@@ -221,5 +221,5 @@ With DNS entries in place, your network knows where to find the NVR when you use
 
 **Network hardening (if not done yet)**
 
-- [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md)
+- [Understanding network segmentation and VLANs](../privacy/network-segmentation.md)
 - [Setting up a camera VLAN in OPNsense](vlan-opnsense.md)

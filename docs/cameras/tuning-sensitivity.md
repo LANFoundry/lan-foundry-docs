@@ -202,4 +202,4 @@ If alerts are too quiet after tuning, the thresholds may be too high. Lower `thr
 
 - [Filtering which events trigger notifications](../notifications/filtering.md), to control which object types and zones send alerts to your phone
 - [Setting up recording zones and motion detection](zones-motion.md), if you haven't set up spatial filters yet
-- [Setting up an AI accelerator](hailo-tpu.md), to improve detection accuracy and move object detection off the CPU
+- [Setting up an AI accelerator](ai-accelerator.md), to improve detection accuracy and move object detection off the CPU

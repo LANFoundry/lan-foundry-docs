@@ -106,7 +106,7 @@ Neither service publishes a port. Neither joins `nvr-network`. They can reach ea
 
 Keeping a container off your LAN isn't the same as trusting it. Any container joined to `nvr-network` can still attempt to reach Frigate, Caddy, or anything else on that network, whether or not those services expect that traffic. Only join `nvr-network` if a container actually needs to talk to what's already on it. For everything else, a separate dedicated network like the example above keeps it fully isolated from Frigate, your recordings, and the outside world.
 
-This is a second layer, not a replacement for the camera VLAN segmentation covered in [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md). VLANs isolate devices on your physical network from each other; Docker's internal networking isolates containers on the same host from each other.
+This is a second layer, not a replacement for the camera VLAN segmentation covered in [Understanding network segmentation and VLANs](../privacy/network-segmentation.md). VLANs isolate devices on your physical network from each other; Docker's internal networking isolates containers on the same host from each other.
 
 ---
 
@@ -114,4 +114,4 @@ This is a second layer, not a replacement for the camera VLAN segmentation cover
 
 - [Hardware potential](hardware-potential.md), for what else the NVR hardware has room to run
 - [Caddy reverse proxy](../network/caddy-reverse-proxy.md), for how hostname routing works in more depth
-- [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md), for the VLAN-level segmentation this pattern complements
+- [Understanding network segmentation and VLANs](../privacy/network-segmentation.md), for the VLAN-level segmentation this pattern complements

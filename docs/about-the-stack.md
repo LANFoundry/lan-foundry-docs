@@ -430,7 +430,7 @@ If you want to check your footage while you're away, that's something you add yo
 | Option | Trade-off |
 |---|---|
 | **[WireGuard on your router](network/vpn-wireguard.md)** | What we recommend. Runs on your own hardware with no third party, but needs a router with a built-in WireGuard server and one forwarded port |
-| **[Tailscale](privacy/remote-access.md)** | Works with any router and behind CGNAT, but you're trusting Tailscale's servers and your login provider with access to your network. [Read the risks](privacy/remote-access.md#the-risks-in-plain-english) first |
+| **[Tailscale](privacy/remote-access-tailscale.md)** | Works with any router and behind CGNAT, but you're trusting Tailscale's servers and your login provider with access to your network. [Read the risks](privacy/remote-access-tailscale.md#the-risks-in-plain-english) first |
 | **Headscale** | Same model as Tailscale with a control server you host yourself, more setup |
 | **ZeroTier** | Similar mesh model to Tailscale, with the same kind of third-party trust |
 
@@ -453,7 +453,7 @@ The guides on this site describe the default Argus configuration. Where an alter
 
 ## Where to go from here
 
-- [Understanding network segmentation and VLANs](privacy/blocking-telemetry.md) — the network layer the stack runs on
+- [Understanding network segmentation and VLANs](privacy/network-segmentation.md) — the network layer the stack runs on
 - [Configuring Caddy as a reverse proxy](network/caddy-reverse-proxy.md) — how hostname routing works
 - [Setting up push notifications](notifications/ntfy-setup.md) — the Frigate → frigate-notify → ntfy chain in detail
-- [Going Further](further/index.md) — Home Assistant integration and community resources
+- [Going Further](more/index.md#going-further) — Home Assistant integration and community resources

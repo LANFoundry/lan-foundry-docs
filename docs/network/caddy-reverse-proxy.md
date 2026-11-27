@@ -276,5 +276,5 @@ This works cleanly but requires editing the hosts file on every device, which is
 With Caddy running, all NVR services are accessible by hostname from your main LAN.
 
 - [Setting up a camera VLAN in OPNsense](vlan-opnsense.md) — isolate your cameras from the rest of your network
-- [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md) — what VLAN segmentation does and why cameras belong on an isolated segment
+- [Understanding network segmentation and VLANs](../privacy/network-segmentation.md) — what VLAN segmentation does and why cameras belong on an isolated segment
 - [Remote access with WireGuard](vpn-wireguard.md) — reach your NVR from outside your home network

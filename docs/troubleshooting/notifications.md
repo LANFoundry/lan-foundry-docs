@@ -190,7 +190,7 @@ See [Option A in Setting up push notifications](../notifications/ntfy-setup.md#o
 If you're using Tailscale for remote access, the ntfy app on your phone reaches the NVR over your tailnet. Notifications arrive only when Tailscale is active on your phone. If alerts stopped after a Tailscale change, check:
 
 - Tailscale is connected on your phone, and the NVR shows as online in the Tailscale admin console
-- If the ntfy app uses `https://ntfy.internal`: subnet routing and Split DNS are still approved and configured, so that name resolves over Tailscale. See [Access services by hostname](../privacy/remote-access.md#optional-access-services-by-hostname)
+- If the ntfy app uses `https://ntfy.internal`: subnet routing and Split DNS are still approved and configured, so that name resolves over Tailscale. See [Access services by hostname](../privacy/remote-access-tailscale.md#optional-access-services-by-hostname)
 - If the ntfy app uses the NVR's raw Tailscale IP: text-only alerts with missing snapshots are expected, because ntfy builds snapshot links from its `base-url` (`https://ntfy.internal`). Setting up Split DNS and switching the app to `https://ntfy.internal` fixes that
 
 For Tailscale, frigate-notify keeps sending to ntfy over the Docker network on the NVR. On an iPhone, ntfy's `server.yml` also needs `upstream-base-url: "https://ntfy.sh"` so the app gets woken up (see the [iPhone note](../notifications/ntfy-setup.md#option-b-wireguard-or-tailscale)).

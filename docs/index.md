@@ -44,14 +44,14 @@ Use the tabs above to browse by topic; Privacy & Security and Going Further are 
 |---|---|
 | [The software stack](about-the-stack.md) | What runs on Argus, why each piece was chosen, and alternatives |
 | [Argus tiers at a glance](argus-tiers.md) | Vigil, Sentinel, Warden, and Enclave side by side: cameras, storage, and network access |
-| [Privacy & Security](privacy/index.md) | Why local recording matters, ONVIF basics, VLAN concepts, Tailscale and its risks |
+| [Privacy & Security](more/index.md#privacy-security) | Why local recording matters, ONVIF basics, VLAN concepts, Tailscale and its risks |
 | [Network Setup](network/index.md) | Camera VLANs, DNS, Caddy hostnames, static IPs, WireGuard remote access |
 | [Camera Setup](cameras/index.md) | Adding cameras to Frigate, zones, detection tuning |
 | [Notifications](notifications/index.md) | ntfy push alerts from Frigate |
 | [Storage](storage/index.md) | How recordings are stored, retention, drive health, expansion |
 | [Maintenance](maintenance/index.md) | Config backup, updates, restore |
 | [Troubleshooting](troubleshooting/index.md) | Symptom-based fixes when something breaks |
-| [Going Further](further/index.md) | Home Assistant, hardware potential, community links |
+| [Going Further](more/index.md#going-further) | Home Assistant, hardware potential, community links |
 
 ---
 
@@ -61,8 +61,8 @@ Pick the group that matches where you are, then the line that fits.
 
 ### Still deciding
 
-- **Want the "why" first:** start with [Why a local security camera system?](privacy/why-local-nvr.md), then [Understanding network segmentation and VLANs](privacy/blocking-telemetry.md).
-- **Starting with an existing home router:** you don't need to replace your router to get started. Read [How much does your router matter?](privacy/privacy-levels.md) to understand what you gain right away and what full camera isolation requires.
+- **Want the "why" first:** start with [Why a local security camera system?](privacy/why-local-nvr.md), then [Understanding network segmentation and VLANs](privacy/network-segmentation.md).
+- **Starting with an existing home router:** you don't need to replace your router to get started. Read [How much does your router matter?](privacy/does-your-router-matter.md) to understand what you gain right away and what full camera isolation requires.
 
 ### Setting it up
 
@@ -73,7 +73,7 @@ Pick the group that matches where you are, then the line that fits.
 ### Already running
 
 - **Something broke:** open the [Troubleshooting overview](troubleshooting/index.md) and choose the guide that matches your symptom.
-- **Building beyond cameras:** see [Going Further](further/index.md) for Home Assistant integration and community resources.
+- **Building beyond cameras:** see [Going Further](more/index.md#going-further) for Home Assistant integration and community resources.
 
 ---
 

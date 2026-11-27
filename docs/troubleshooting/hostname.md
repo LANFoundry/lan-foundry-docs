@@ -317,7 +317,7 @@ If you've worked through this guide and your services are loading, you're in goo
 **Continue building out the stack**
 
 - [Adding your first camera to Frigate](../cameras/first-camera.md)
-- [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md)
+- [Understanding network segmentation and VLANs](../privacy/network-segmentation.md)
 - [Setting up a camera VLAN in OPNsense](../network/vlan-opnsense.md)
 
 **Related setup guides**

@@ -114,7 +114,7 @@ nav:
     - Tested camera list: cameras/tested-cameras.md
     - Camera VLAN placement: cameras/vlan-placement.md
     - Recording zones and motion: cameras/zones-motion.md
-    - AI accelerator setup: cameras/hailo-tpu.md
+    - AI accelerator setup: cameras/ai-accelerator.md
     - Tuning motion sensitivity: cameras/tuning-sensitivity.md
   - Notifications:
     - Overview: notifications/index.md
@@ -148,23 +148,23 @@ nav:
   # and optional extras) under one tab instead of two more top-level peers —
   # was 11 top-level tabs before this pass (including a since-removed
   # duplicate "Home" entry, see the extra.homepage comment above), now 9.
-  # Both keep their own Overview pages and full page lists, just nested one
-  # level deeper; this only changes where they live in the tab bar, not
-  # their content or URLs. Named "More" rather than "Reference": once the
+  # Both keep their full page lists, nested one level deeper. The tab bar
+  # only shows "More", so the two section landings were merged into one
+  # combined landing (more/index.md) that lists both sections on a single
+  # page, so readers don't have to pick a sub-section first. Named "More" rather than "Reference": once the
   # Enclave tier page moved to Network Setup (it's a network-topology
   # choice, not an extra — see that section's nav), everything left here is
   # genuinely lighter-weight background/optional material, so a plain
   # catch-all label is honest rather than underselling something.
   - More:
+    - Overview: more/index.md
     - Privacy & Security:
-      - Overview: privacy/index.md
       - Why local NVR: privacy/why-local-nvr.md
-      - How much does your router matter: privacy/privacy-levels.md
+      - How much does your router matter: privacy/does-your-router-matter.md
       - What is ONVIF: privacy/what-is-onvif.md
-      - Understanding network segmentation and VLANs: privacy/blocking-telemetry.md
-      - Remote access with Tailscale: privacy/remote-access.md
+      - Understanding network segmentation and VLANs: privacy/network-segmentation.md
+      - Remote access with Tailscale: privacy/remote-access-tailscale.md
     - Going Further:
-      - Overview: further/index.md
       - Additional notification integrations: further/notification-integrations.md
       - Adding Home Assistant: further/home-assistant.md
       - Frigate + Home Assistant: further/frigate-home-assistant.md

@@ -6,7 +6,7 @@ hide_feedback: true
 
 Connect the NVR and cameras on your LAN: VLANs, DNS, hostnames, static IPs, and optional remote access.
 
-The guides in this section assume a VLAN-capable router. If you're starting with a standard consumer router, see [How much does your router matter?](../privacy/privacy-levels.md) for what you can do today and what the path to full network isolation looks like.
+The guides in this section assume a VLAN-capable router. If you're starting with a standard consumer router, see [How much does your router matter?](../privacy/does-your-router-matter.md) for what you can do today and what the path to full network isolation looks like.
 
 Each guide stands on its own, so open the one for the part you're working on.
 

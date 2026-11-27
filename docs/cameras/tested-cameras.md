@@ -81,7 +81,7 @@ Match bitrates in the camera's web interface if live view or recordings stutter.
 
 ### Argus-specific notes
 
-- Cloud and phone-home features should remain disabled. See [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md) for why isolation matters.
+- Cloud and phone-home features should remain disabled. See [Understanding network segmentation and VLANs](../privacy/network-segmentation.md) for why isolation matters.
 - OSD (timestamp overlays) is adjusted in the camera web UI, not in Frigate.
 - If you change the camera password, update every stream URL in `config.yml`.
 

@@ -5,7 +5,7 @@ By default, your Argus NVR is only reachable from inside your home network. Noth
 WireGuard is a VPN protocol, not a service. There's no account to sign up for and nothing hosted on your behalf. If your router has a built-in WireGuard server, you're building a private, encrypted tunnel straight into your own network using nothing but your own hardware. The cost of that independence is a bit of setup: the router needs to support it in the first place, you forward a port yourself, and you configure each device by hand.
 
 !!! tip "Router can't run WireGuard?"
-    If your router has no built-in WireGuard server, or your internet provider puts you behind CGNAT (common on cellular, satellite, and some fiber connections, and it stops port forwarding from working), see [Remote access with Tailscale](../privacy/remote-access.md). Read [its risks section](../privacy/remote-access.md#the-risks-in-plain-english) before you decide.
+    If your router has no built-in WireGuard server, or your internet provider puts you behind CGNAT (common on cellular, satellite, and some fiber connections, and it stops port forwarding from working), see [Remote access with Tailscale](../privacy/remote-access-tailscale.md). Read [its risks section](../privacy/remote-access-tailscale.md#the-risks-in-plain-english) before you decide.
 
 !!! note "Not applicable to Enclave"
     Forwarding a port requires a router with a WAN connection to forward it on. [Enclave](enclave-tier.md) pairs with an air-gapped network with no WAN connectivity by design; kiosk mode on an attached monitor is the interface for that tier.
@@ -94,6 +94,6 @@ If the tunnel shows as active but nothing loads, check the peer's `AllowedIPs`: 
 
 ## Where to go from here
 
-- [Remote access with Tailscale](../privacy/remote-access.md), the fallback if your router can't host WireGuard
+- [Remote access with Tailscale](../privacy/remote-access-tailscale.md), the fallback if your router can't host WireGuard
 - [Caddy reverse proxy](caddy-reverse-proxy.md), for how the `.internal` hostnames this guide reaches actually work
 - [Hardware potential](../further/hardware-potential.md), for other services worth running that become more useful once remote access is in place

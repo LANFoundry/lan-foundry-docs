@@ -171,7 +171,20 @@ In the Frigate web interface, open **Settings > System > Detectors and model**. 
 
 ### Check inference speed
 
-The Frigate web interface doesn't show detector inference speed, but Frigate's stats API does. The full response covers every camera, process, and service, so filter it down to the detectors.
+In the Frigate web interface, click **Settings**, then click **System metrics** at the top of the pop-up menu. The detector section lists each detector by the key under `detectors:` in your config (`hailo` in the example above) along with its inference speed. The same page also shows metrics for the rest of the system.
+
+Compare the detector's inference speed against these baselines:
+
+| Detector | Expected inference time |
+|---|---|
+| CPU (no accelerator) | 80–150ms |
+| Hailo-8 (YOLOv6n) | 3-10ms |
+
+If the number is in the CPU range, Frigate is not using the accelerator. See troubleshooting below.
+
+#### Alternative: Frigate stats API
+
+If you're working over SSH or want to script the check, Frigate's stats API reports the same numbers. The full response covers every camera, process, and service, so filter it down to the detectors.
 
 With `jq` (`sudo apt install jq` if it isn't installed):
 
@@ -186,14 +199,9 @@ sudo docker exec frigate curl -s http://127.0.0.1:5000/api/stats \
   | python3 -c 'import json,sys; [print(k, round(v["inference_speed"],1), "ms") for k,v in json.load(sys.stdin)["detectors"].items()]'
 ```
 
-The detector name in the output matches the key under `detectors:` in your config (`hailo` in the example above). Compare its `inference_speed` against these baselines:
+The detector name in the output matches the key under `detectors:` in your config. Compare its `inference_speed` against the baselines table above.
 
-| Detector | Expected inference time |
-|---|---|
-| CPU (no accelerator) | 80–150ms |
-| Hailo-8 (YOLOv6n) | 3-10ms |
-
-If the number is in the CPU range, Frigate is not using the accelerator. See troubleshooting below.
+### Check the logs
 
 You can also confirm from the logs:
 

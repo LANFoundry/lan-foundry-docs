@@ -60,7 +60,7 @@ Local NVR tends to be a great fit if you:
 - Are tired of subscription fees for something you already paid for
 - Want a system you actually own and control
 - Are comfortable spending an afternoon on initial setup
-- Have a standard home router or are willing to eventually upgrade to one with VLAN support. A consumer router is a fine starting point. See [How much does your router matter?](privacy-levels.md) for what the options look like.
+- Have a standard home router or are willing to eventually upgrade to one with VLAN support. A consumer router is a fine starting point. See [How much does your router matter?](does-your-router-matter.md) for what the options look like.
 It's probably not the right fit if you want something that works completely out of the box with zero configuration, or if you're comfortable with a cloud subscription and don't have strong feelings about where your footage lives.
  
 If you're in the first camp, you're in the right place.

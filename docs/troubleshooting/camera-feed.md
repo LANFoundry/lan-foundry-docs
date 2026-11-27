@@ -148,7 +148,7 @@ Common mistakes:
 
 To confirm a firewall block, check OPNsense under **Firewall**, then **Log Files**, then **Live View**. Filter for your camera VLAN interface and look for blocked entries between the NVR IP and the camera IP while Frigate is trying to connect.
 
-If you haven't set up a camera VLAN yet, see [Understanding network segmentation and VLANs](../privacy/blocking-telemetry.md) and the [OPNsense VLAN guide](../network/vlan-opnsense.md).
+If you haven't set up a camera VLAN yet, see [Understanding network segmentation and VLANs](../privacy/network-segmentation.md) and the [OPNsense VLAN guide](../network/vlan-opnsense.md).
 
 ---
 
